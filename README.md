@@ -83,3 +83,14 @@ Dataset: Bohanec, M. (1997). *Car Evaluation*, UCI ML Repository (<https://archi
 10. Mantovani, R. G., et al. (2024). Better trees: an empirical study on hyperparameter tuning of classification decision tree induction algorithms. *Data Mining and Knowledge Discovery*, 38(3), 1364–1416. <https://doi.org/10.1007/s10618-024-01002-5>
 11. Ribeiro, M. T., Singh, S., & Guestrin, C. (2016). "Why Should I Trust You?": Explaining the Predictions of Any Classifier. *ACM SIGKDD*, 1135–1144. <https://arxiv.org/abs/1602.04938>
 12. Lundberg, S. M., & Lee, S.-I. (2017). A Unified Approach to Interpreting Model Predictions. *NeurIPS*, 30. <https://arxiv.org/abs/1705.07874>
+
+---
+
+## Kontribusi Anggota Kelompok
+
+| Anggota | NIM | Tugas Utama & Kontribusi | Bukti Pekerjaan |
+| --- | --- | --- | --- |
+| Muhammad Farhan Assafari | M0403241176 | Formulasi masalah, tinjauan metode, dan perancangan skenario eksperimen | Draf Bab I–II & rancangan eksperimen |
+| Muh Arifaushan | M0403241075 | Audit/EDA dataset, preprocessing & representasi input, serta penyusunan Bab III & presentasi | Draf Bab III, tabel/penjelasan data & slide |
+| Nanda Zahran Syafiq | M0403241098 | Implementasi KNN mandiri, pengujian variasi parameter, dan reproduksibilitas kode | Kode ScratchKNN & notebook eksperimen |
+| Muhamad Raihan Pratama Putra Setyatmoko | M0403241064 | Evaluasi metrik, visualisasi hasil, analisis kesalahan/interpretabilitas, dan integrasi laporan | Grafik evaluasi, Bab IV–V & berkas laporan final |
