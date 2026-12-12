@@ -7,6 +7,15 @@ Analisis komparatif **K-Nearest Neighbors (mandiri)** dan **Decision Tree** pada
 
 ---
 
+## Berkas
+## PPT Laporan Akhir
+[📄 Buka PPT Laporan Akhir (PDF)](./Kelompok%2029%20-%20PPT%20Laporan%20Akhir%20AI.pdf)
+
+## Laporan Akhir
+[📄 Buka Laporan Akhir (PDF)](./Kelompok%2029%20-%20Laporan%20Akhir%20Proyek%20Akhir%20Kecerdasan%20Buatan%20-%20Google%20Docs.pdf)
+
+---
+
 ## Hasil Utama
 
 Pembagian Stratified 80:20 (`SEED = 42`; `1.382` latih, `346` uji) dan seleksi hiperparameter pada **5-Fold Stratified CV** dengan metrik utama **macro-F1**:
